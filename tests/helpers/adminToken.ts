@@ -13,7 +13,7 @@ export function adminToken(
 ): string {
     const payload: JwtPayload = {
         userId: adminId,
-        email: `${role}@gachamap.io`,
+        email: `${role}@gachavi.io`,
         kind: 'admin',
         role,
     };

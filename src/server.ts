@@ -13,7 +13,7 @@ async function bootstrap(): Promise<void> {
     }
 
     const server = app.listen(env.PORT, () => {
-        logger.info(`GachaMap API listening on :${env.PORT} (${env.NODE_ENV})`);
+        logger.info(`Gachavi API listening on :${env.PORT} (${env.NODE_ENV})`);
     });
 
     const shutdown = async (signal: string) => {

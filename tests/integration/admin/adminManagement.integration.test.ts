@@ -1,5 +1,5 @@
 /**
- * Admin 운영자 관리(/admin/admins) — admin 전용. gotcha-map-policy §9 (Q5).
+ * Admin 운영자 관리(/admin/admins) — admin 전용. gachavi-policy §9 (Q5).
  * 계정 생성(member 매장 배정) / 목록 / 권한 차단 + 감사 로그.
  */
 import request from 'supertest';

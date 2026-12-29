@@ -150,9 +150,9 @@ export function buildPostmanCollection(
 
     return {
         info: {
-            name: options.name ?? 'GachaMap API',
+            name: options.name ?? 'Gachavi API',
             description:
-                'GachaMap 백엔드 API 컬렉션. `npm run postman:generate` 로 라우트 레지스트리에서 자동 생성됩니다.',
+                'Gachavi 백엔드 API 컬렉션. `npm run postman:generate` 로 라우트 레지스트리에서 자동 생성됩니다.',
             schema: COLLECTION_SCHEMA,
         },
         item: Array.from(folders.values()),

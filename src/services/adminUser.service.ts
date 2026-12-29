@@ -38,7 +38,7 @@ function toAdminUser(row: PublicUserRow): AdminUserResponse {
 }
 
 /**
- * admin·staff 는 PII(이메일) 풀 노출 (gotcha-map-policy §7 — Q2 확정).
+ * admin·staff 는 PII(이메일) 풀 노출 (gachavi-policy §7 — Q2 확정).
  * member 는 회원 라우트에 접근하지 못하므로 도달하지 않는다.
  * 마스킹 분기는 향후 역할 추가 대비로 유지(현 운영 역할에는 적용 안 됨).
  */

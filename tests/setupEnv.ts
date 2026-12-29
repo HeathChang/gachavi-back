@@ -15,4 +15,4 @@ process.env.CORS_ORIGIN = 'http://localhost:3000';
 process.env.RATE_LIMIT_MAX = '10000';
 process.env.AUTH_RATE_LIMIT_MAX = '10000';
 process.env.BCRYPT_ROUNDS = '4';
-process.env.SERVICE_NAME = 'gachamap-api-test';
+process.env.SERVICE_NAME = 'gachavi-api-test';

@@ -1,5 +1,5 @@
 /**
- * 소비자 매장 조회 — 옵션 A 병합(gotcha-map-policy §5) 회귀 방지.
+ * 소비자 매장 조회 — 옵션 A 병합(gachavi-policy §5) 회귀 방지.
  *  - getStoreGachaList(productId): 가격 비교 = store_products(원본) + 매장 오버라이드(추가본), source 플래그.
  *  - getStoreCatalog(storeId): 매장 취급 상품 = 카탈로그 + 매장 추가본. productId=null 오버라이드는 override_id 를 키로.
  */

@@ -301,7 +301,7 @@ defineRoute(adminRouter, BASE, {
 });
 
 // ----------------------------------------------------------------
-// Admin Store Products (매장 가격·재고 — gotcha-map-policy §4)
+// Admin Store Products (매장 가격·재고 — gachavi-policy §4)
 //   admin/staff 전 매장, member 자기 매장(requireStoreOwnership). 가격 비교의 데이터 입력 경로.
 // ----------------------------------------------------------------
 
@@ -364,7 +364,7 @@ defineRoute(adminRouter, BASE, {
 });
 
 // ----------------------------------------------------------------
-// Admin Store Catalog Overrides (매장별 카탈로그 추가/보강 — gotcha-map-policy §5, 옵션 A)
+// Admin Store Catalog Overrides (매장별 카탈로그 추가/보강 — gachavi-policy §5, 옵션 A)
 // ----------------------------------------------------------------
 
 defineRoute(adminRouter, BASE, {
@@ -691,7 +691,7 @@ defineRoute(adminRouter, BASE, {
 });
 
 // ----------------------------------------------------------------
-// Admin Operator Management (운영자 계정 관리 — admin 전용, gotcha-map-policy §9)
+// Admin Operator Management (운영자 계정 관리 — admin 전용, gachavi-policy §9)
 //   계정 생성(role 선택 + member 매장 배정) / 상태 변경 / 비밀번호 재설정. 전부 감사 로그.
 // ----------------------------------------------------------------
 

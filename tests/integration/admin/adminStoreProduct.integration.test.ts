@@ -1,6 +1,6 @@
 /**
  * Admin 매장 가격·재고(store_products) + 카탈로그 오버라이드(store_product_overrides).
- * gotcha-map-policy §4·§5 — 소유권 가드(member 자기 매장만) + 감사 로그 회귀 방지.
+ * gachavi-policy §4·§5 — 소유권 가드(member 자기 매장만) + 감사 로그 회귀 방지.
  */
 import request from 'supertest';
 

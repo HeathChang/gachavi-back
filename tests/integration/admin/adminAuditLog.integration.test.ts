@@ -36,7 +36,7 @@ describe('GET /api/v1/admin/audit-logs', () => {
                 {
                     audit_id: 'a1',
                     admin_id: 'admin-1',
-                    admin_email: 'ops@gachamap.io',
+                    admin_email: 'ops@gachavi.io',
                     admin_name: '운영자',
                     action: 'tag.create',
                     target_type: 'tag',
@@ -55,7 +55,7 @@ describe('GET /api/v1/admin/audit-logs', () => {
         expect(res.status).toBe(200);
         expect(res.body.data.items[0]).toMatchObject({
             auditId: 'a1',
-            adminEmail: 'ops@gachamap.io',
+            adminEmail: 'ops@gachavi.io',
             adminName: '운영자',
             action: 'tag.create',
             // diff 가 JSON 문자열이면 service 가 파싱해서 객체로 반환해야 함

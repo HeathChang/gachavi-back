@@ -1,5 +1,5 @@
 -- ================================================================
--- GachaMap Seed Data
+-- Gachavi Seed Data
 -- 개발/테스트용 샘플 데이터. 운영 DB에는 절대 적용 금지.
 -- 모든 INSERT는 ON CONFLICT DO NOTHING 으로 idempotent 보장.
 -- ================================================================
@@ -152,10 +152,10 @@ ON CONFLICT DO NOTHING;
 -- ================================================================
 -- 7. Test User
 -- ================================================================
--- email: test@gachamap.com / password: Test1234! (bcrypt 12 rounds, sample hash)
+-- email: test@gachavi.com / password: Test1234! (bcrypt 12 rounds, sample hash)
 -- 실제 사용 전 바드시 비밀번호 재설정 권장.
 INSERT INTO users (user_id, email, password, nickname, gender, user_status, user_flag) VALUES
-    ('user-test-001', 'test@gachamap.com', '$2b$12$Q5j1m7kF9DxR3vH5pY8eYuJ3K4LhB6VnP2wA8sT0eX1cD9fGmLqGS', '테스트유저', 'F', 1, 0)
+    ('user-test-001', 'test@gachavi.com', '$2b$12$Q5j1m7kF9DxR3vH5pY8eYuJ3K4LhB6VnP2wA8sT0eX1cD9fGmLqGS', '테스트유저', 'F', 1, 0)
 ON CONFLICT DO NOTHING;
 
 -- ================================================================
@@ -173,8 +173,8 @@ ON CONFLICT DO NOTHING;
 -- 9. Announcements (공지사항)
 -- ================================================================
 INSERT INTO announcements (announce_id, title, content, is_active) VALUES
-    ('ann-001', 'GachaMap 정식 오픈 안내',
-     'GachaMap 서비스가 정식 오픈되었습니다. 가까운 가챠샵을 한눈에 찾아보세요.',
+    ('ann-001', 'Gachavi 정식 오픈 안내',
+     'Gachavi 서비스가 정식 오픈되었습니다. 가까운 가챠샵을 한눈에 찾아보세요.',
      TRUE),
     ('ann-002', '2026년 봄 한정판 입고 안내',
      '시나모롤 봄 시즌 한정 키링이 일부 매장에 입고되었습니다.',
