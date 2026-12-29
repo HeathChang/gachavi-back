@@ -33,7 +33,7 @@ describe('POST /api/v1/admin/login', () => {
         mockQuery.mockResolvedValueOnce([
             {
                 admin_id: 'a1',
-                email: 'ops@gachamap.io',
+                email: 'ops@gachavi.io',
                 password: hashed,
                 name: '운영자',
                 role: 'admin',
@@ -45,7 +45,7 @@ describe('POST /api/v1/admin/login', () => {
 
         const res = await request(app)
             .post('/api/v1/admin/login')
-            .send({ email: 'ops@gachamap.io', password: 'wrong-pw' });
+            .send({ email: 'ops@gachavi.io', password: 'wrong-pw' });
 
         expect(res.status).toBe(401);
         expect(res.body.code).toBe('INVALID_ADMIN_CREDENTIALS');
@@ -69,7 +69,7 @@ describe('GET /api/v1/admin/me', () => {
         mockQuery.mockResolvedValueOnce([
             {
                 admin_id: 'admin-test',
-                email: 'ops@gachamap.io',
+                email: 'ops@gachavi.io',
                 name: '운영자',
                 role: 'admin',
                 admin_status: 1,
@@ -85,7 +85,7 @@ describe('GET /api/v1/admin/me', () => {
         expect(res.status).toBe(200);
         expect(res.body.data).toMatchObject({
             adminId: 'admin-test',
-            email: 'ops@gachamap.io',
+            email: 'ops@gachavi.io',
             role: 'admin',
         });
     });

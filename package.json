@@ -1,7 +1,7 @@
 {
-  "name": "gachamap-be",
+  "name": "gachavi-be",
   "version": "1.0.0",
-  "description": "GachaMap Backend API Server",
+  "description": "Gachavi Backend API Server",
   "main": "dist/server.js",
   "engines": {
     "node": ">=20 <23"

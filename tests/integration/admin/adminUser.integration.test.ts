@@ -1,6 +1,6 @@
 /**
  * Admin 회원 — 접근 권한 + PII 노출 정책의 컨트롤러 통합 검증.
- * gotcha-map-policy §7 (Q2 확정): admin·staff 모두 이메일 풀 노출. member 는 회원 라우트 접근 불가.
+ * gachavi-policy §7 (Q2 확정): admin·staff 모두 이메일 풀 노출. member 는 회원 라우트 접근 불가.
  * (마스킹 유틸 자체 검증은 tests/utils/mask.test.ts 에 있음.)
  */
 import request from 'supertest';

@@ -58,7 +58,7 @@ describe('adminAuthMiddleware', () => {
     it('admin 토큰은 통과시키고 req.user 에 role 을 주입한다', async () => {
         const token = sign({
             userId: 'admin-1',
-            email: 'ops@gachamap.io',
+            email: 'ops@gachavi.io',
             kind: 'admin',
             role: 'admin',
         });
@@ -74,7 +74,7 @@ describe('requireAdminRole', () => {
     it('허용 역할 외에는 403 + ADMIN_ROLE_FORBIDDEN', async () => {
         const token = sign({
             userId: 'admin-2',
-            email: 'member@gachamap.io',
+            email: 'member@gachavi.io',
             kind: 'admin',
             role: 'member',
         });
@@ -88,7 +88,7 @@ describe('requireAdminRole', () => {
     it('허용 역할이면 200 으로 통과', async () => {
         const token = sign({
             userId: 'admin-3',
-            email: 'cs@gachamap.io',
+            email: 'cs@gachavi.io',
             kind: 'admin',
             role: 'staff',
         });

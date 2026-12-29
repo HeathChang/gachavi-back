@@ -8,7 +8,7 @@ describe('admin.schema', () => {
     describe('adminLoginSchema', () => {
         it('유효한 로그인 페이로드를 통과시킨다', () => {
             const result = adminLoginSchema.safeParse({
-                email: 'ops@gachamap.io',
+                email: 'ops@gachavi.io',
                 password: 'admin1234',
             });
             expect(result.success).toBe(true);
@@ -24,7 +24,7 @@ describe('admin.schema', () => {
 
         it('빈 비밀번호는 실패한다', () => {
             const result = adminLoginSchema.safeParse({
-                email: 'ops@gachamap.io',
+                email: 'ops@gachavi.io',
                 password: '',
             });
             expect(result.success).toBe(false);

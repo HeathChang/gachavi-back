@@ -33,7 +33,7 @@ describe('envSchema — M1 운영 안전값 가드', () => {
             NODE_ENV: 'production',
             COOKIE_SECURE: 'true',
             COOKIE_SAMESITE: 'none',
-            CORS_ORIGIN: 'https://admin.gachamap.co.kr,https://gachamap.co.kr',
+            CORS_ORIGIN: 'https://admin.gachavi.kr,https://gachavi.kr',
         });
         expect(r.success).toBe(true);
     });

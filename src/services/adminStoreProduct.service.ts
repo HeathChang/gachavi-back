@@ -1,6 +1,6 @@
 /**
  * 어드민 매장 가격·재고(store_products) + 매장별 카탈로그 오버라이드(store_product_overrides).
- * gotcha-map-policy §4·§5. 소유권은 라우트의 requireStoreOwnership 가 1차 차단하고,
+ * gachavi-policy §4·§5. 소유권은 라우트의 requireStoreOwnership 가 1차 차단하고,
  * 서비스는 모든 by-id 쿼리에 `AND store_id = ?` 를 붙여 교차-매장 접근을 2차 차단한다.
  */
 import { query } from '../config/database';

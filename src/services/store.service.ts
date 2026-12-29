@@ -296,7 +296,7 @@ export async function deleteStore(storeId: string, actor: AuditActor) {
 }
 
 export async function getStoreGachaList(productId: string) {
-    // gotcha-map-policy §5 (옵션 A): 원본(카탈로그 store_products) + 매장 추가본(store_product_overrides)을
+    // gachavi-policy §5 (옵션 A): 원본(카탈로그 store_products) + 매장 추가본(store_product_overrides)을
     // 함께 노출한다. source 로 프론트가 구분하되, "가격 비교"이므로 전체 최저가가 최상단에 오도록 통합 정렬한다.
     const catalogSql = `
         SELECT s.store_id, s.name, s.address, s.lat, s.lon, s.phone, s.description,
@@ -371,7 +371,7 @@ export async function getStoreGachaList(productId: string) {
     return combined;
 }
 
-// 한 매장이 취급하는 상품 목록 (소비자 매장 상세용). gotcha-map-policy §5 옵션 A:
+// 한 매장이 취급하는 상품 목록 (소비자 매장 상세용). gachavi-policy §5 옵션 A:
 // 카탈로그(store_products⋈products) + 매장 추가본(store_product_overrides)을 함께 반환한다.
 // 응답은 소비자 product 카드와 호환되도록 minPrice/maxPrice = 매장 가격으로 채운다.
 export async function getStoreCatalog(storeId: string) {

@@ -214,7 +214,7 @@ export const adminUpdateUserStatusSchema = z.object({
 export type AdminUpdateUserStatusInput = z.infer<typeof adminUpdateUserStatusSchema>;
 
 // 어드민 매장 가격·재고 (store_products) ———————————————————————————
-// gotcha-map-policy §4: admin/staff 전 매장, member 자기 매장(소유권 가드).
+// gachavi-policy §4: admin/staff 전 매장, member 자기 매장(소유권 가드).
 
 export const adminCreateStoreProductSchema = z.object({
     productId: z.string().trim().min(1, 'productId 가 필요합니다.').max(36),
@@ -234,7 +234,7 @@ export const adminUpdateStoreProductSchema = z
 export type AdminUpdateStoreProductInput = z.infer<typeof adminUpdateStoreProductSchema>;
 
 // 어드민 매장별 카탈로그 오버라이드 (store_product_overrides) ——————————————
-// gotcha-map-policy §5 (옵션 A). productId null = 매장 신규 추가 상품.
+// gachavi-policy §5 (옵션 A). productId null = 매장 신규 추가 상품.
 
 export const adminCreateOverrideSchema = z.object({
     productId: z.string().trim().min(1).max(36).optional().nullable(),
@@ -250,7 +250,7 @@ export const adminUpdateOverrideSchema = adminCreateOverrideSchema.partial();
 export type AdminUpdateOverrideInput = z.infer<typeof adminUpdateOverrideSchema>;
 
 // 어드민 운영자 관리 (admin_users) — admin 전용 ——————————————————————
-// gotcha-map-policy §9 (Q5): admin 이 /admins 화면에서 계정 생성 + 매장 배정.
+// gachavi-policy §9 (Q5): admin 이 /admins 화면에서 계정 생성 + 매장 배정.
 
 const ADMIN_ROLES = ['admin', 'staff', 'member'] as const;
 

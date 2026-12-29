@@ -2,7 +2,7 @@
  * 어드민 시드 스크립트. 최초 admin 부트스트랩 용도(이후 운영자 계정은 /admins 화면에서 생성).
  *
  * 사용:
- *   npm run db:seed:admin -- --email=ops@gachamap.io --password=admin1234 --name=운영자 --role=admin
+ *   npm run db:seed:admin -- --email=ops@gachavi.io --password=admin1234 --name=운영자 --role=admin
  *   npm run db:seed:admin -- --email=점주@store.com --password=pw1234 --role=member --store-id=<storeId>
  *
  * 같은 email 이 이미 있으면 비밀번호/역할/이름/매장을 갱신한다 (로컬 개발 편의).

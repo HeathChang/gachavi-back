@@ -1,5 +1,5 @@
 /**
- * 운영자(admin_users) 관리 — admin 전용 (gotcha-map-policy §9, Q5).
+ * 운영자(admin_users) 관리 — admin 전용 (gachavi-policy §9, Q5).
  * 계정 생성/상태변경/비밀번호 재설정. member 생성 시 담당 매장(store_id) 배정.
  * 모든 mutation 은 감사 로그(targetType=admin_user) 기록.
  */

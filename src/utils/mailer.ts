@@ -69,9 +69,9 @@ export async function sendPasswordResetEmail(
     code: string,
     ttlMinutes: number,
 ): Promise<boolean> {
-    const subject = '[가챠맵] 비밀번호 재설정 코드';
+    const subject = '[가챠비] 비밀번호 재설정 코드';
     const text = [
-        '가챠맵 비밀번호 재설정 요청이 접수되었습니다.',
+        '가챠비 비밀번호 재설정 요청이 접수되었습니다.',
         '',
         '아래 코드를 앱의 "재설정 코드" 입력란에 붙여넣어 주세요.',
         '',
@@ -82,7 +82,7 @@ export async function sendPasswordResetEmail(
     ].join('\n');
     const html = `
         <div style="font-family:system-ui,-apple-system,sans-serif;line-height:1.6;color:#222">
-          <p>가챠맵 비밀번호 재설정 요청이 접수되었습니다.</p>
+          <p>가챠비 비밀번호 재설정 요청이 접수되었습니다.</p>
           <p>아래 코드를 앱의 <b>"재설정 코드"</b> 입력란에 붙여넣어 주세요.</p>
           <p style="font-family:monospace;font-size:15px;background:#f4f4f5;padding:12px 16px;border-radius:8px;word-break:break-all">${code}</p>
           <p style="color:#666;font-size:13px">이 코드는 ${ttlMinutes}분 후 만료됩니다. 본인이 요청하지 않았다면 이 메일을 무시하셔도 됩니다.</p>

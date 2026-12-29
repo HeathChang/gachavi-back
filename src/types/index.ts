@@ -23,7 +23,7 @@ export interface PaginationResult {
 // JWT 토큰 페이로드
 //   kind 미지정 또는 'user' = 일반 사용자 토큰 (기존 호환).
 //   'admin' = 어드민 토큰. role 필수. adminAuth 미들웨어가 kind 일치를 강제한다.
-// 운영 역할 (gotcha-map-policy §2): admin(전권) / staff(중앙 운영) / member(매장 점주).
+// 운영 역할 (gachavi-policy §2): admin(전권) / staff(중앙 운영) / member(매장 점주).
 //   주의: member 는 admin_users 의 점주 역할이며, 소비자 회원(users, kind:'user')과 다르다.
 export type AdminRole = 'admin' | 'staff' | 'member';
 
@@ -119,7 +119,7 @@ export interface StoreProductRow {
     updated_at: Date;
 }
 
-// 매장별 카탈로그 오버라이드 (gotcha-map-policy §5). product_id NULL = 매장 신규 추가 상품.
+// 매장별 카탈로그 오버라이드 (gachavi-policy §5). product_id NULL = 매장 신규 추가 상품.
 export interface StoreProductOverrideRow {
     override_id: string;
     store_id: string;

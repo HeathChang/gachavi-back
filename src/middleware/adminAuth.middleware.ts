@@ -65,7 +65,7 @@ export function requireAdminRole(...allowed: AdminRole[]) {
 }
 
 /**
- * 매장 소유권 검사 (gotcha-map-policy §3 — 행 단위 권한). requireAdminRole 뒤에 체이닝한다.
+ * 매장 소유권 검사 (gachavi-policy §3 — 행 단위 권한). requireAdminRole 뒤에 체이닝한다.
  *  - admin / staff: 전 매장 권한 → 항상 통과.
  *  - member: 담당 매장(req.user.storeId)이 있어야 하고, 대상 store 가 그 매장일 때만 통과.
  * extractStoreId 로 요청에서 대상 store id 를 뽑는다 (기본: req.params.storeId).

@@ -1,6 +1,6 @@
-# gachamap API 이미지. 홈서버 스테이징과 (전환 후) Railway 운영이 같은 이미지를 쓴다.
-# 빌드: docker build -t gachamap-api .
-# 실행 전 마이그레이션: docker run --rm --env-file <env> gachamap-api node dist/scripts/migrate.js
+# gachavi API 이미지. 홈서버 스테이징과 (전환 후) Railway 운영이 같은 이미지를 쓴다.
+# 빌드: docker build -t gachavi-api .
+# 실행 전 마이그레이션: docker run --rm --env-file <env> gachavi-api node dist/scripts/migrate.js
 
 FROM node:22-bookworm-slim AS build
 WORKDIR /app
